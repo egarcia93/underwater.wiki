@@ -1,1 +1,1 @@
-In the hall of sound you can play real musical instruments around you for creating you own songs. There is some ancient instruments from the pre-synthetic era and some new ones.
+In the hall of sound you can play real musical instruments around you for creating sound. There is some ancient instruments from the pre-synthetic era and some new ones.
